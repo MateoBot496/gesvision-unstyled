@@ -11,8 +11,8 @@ export default function Menubar({ model }: Props) {
   const searchBar = <BasicDemo />;
 
   return (
-    <div className="w-full shadow-sm">
-      <div className="max-w-7xl mx-auto px-10 6xl:px-0">
+    <div className="w-full border-b-2 border-gray-300 bg-navbar sticky">
+      <div className="max-w-7xl mx-auto px-10 xl:px-0 ">
       
         <PRMenubar
           start={logo}
@@ -21,7 +21,7 @@ export default function Menubar({ model }: Props) {
           className=""
           pt={{
             root: { className: "navbar-root" },
-            menu: { className: "navbar-menu xl:!flex !hidden" },
+            menu: { className: "navbar-menu md:!flex !hidden" },
             menuitem: (options) => ({
               
               className: `navbar-item ${options?.context?.active ? 'is-active' : ''}`,

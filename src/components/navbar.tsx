@@ -62,6 +62,7 @@ const menuItems: MenuItem[] = [
       }
     ]
   },
+  { label: "Kit digital" },
   { label: "Acceder" }
 ];
 export default function Navbar() {

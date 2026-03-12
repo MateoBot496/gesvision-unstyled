@@ -54,7 +54,7 @@ export default function BasicDemo() {
                 value={value}
                 suggestions={items}
                 completeMethod={search}
-                className="flex-1 hidden sm:flex"
+                className="flex-1 hidden xl:flex"
                 onChange={(e) => setValue(e.value)}
                 placeholder="Search fruits..."
                 pt={autoCompleteStyles} 
@@ -63,7 +63,7 @@ export default function BasicDemo() {
                 Empieza gratis 
             </Button>
             {/* Added a hover effect to the toggle */}
-            <button className="p-2 hover:bg-gray-100 rounded-full transition-colors xl:hidden" onClick={() => toggleModal1()}> 
+            <button className="p-2 hover:bg-gray-100 rounded-full transition-colors md:hidden" onClick={() => toggleModal1()}> 
                 <svg width="24" className="!flex" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" />
                 </svg>
@@ -73,7 +73,9 @@ export default function BasicDemo() {
         {/* Modal/Dropdown Area */}
         {modal1 && (
             // Cleaned up the positioning and added shadow/rounded corners
-            <div className="absolute top-[70px] left-4 right-4 bg-white border border-gray-200 shadow-xl rounded-lg p-4 z-[60] animate-in fade-in slide-in-from-top-2 duration-200">
+            <div className="absolute top-[70px] left-4 right-4 bg-white 
+            border border-gray-200 shadow-xl rounded-lg p-4 z-[60] animate-in 
+            fade-in slide-in-from-top-2 duration-200">
                 <h3 className="font-bold mb-2 text-gray-800">Menú de Navegación</h3>
                 <ul className="space-y-2 text-gray-600">
                     <li className="p-2 hover:bg-gray-50 rounded cursor-pointer">Inicio</li>
